@@ -19,3 +19,4 @@ UI/UX : 고가은
 
 # 🖇 개발일지
 - 소윤호 [Tistory](https://triplexlab.tistory.com/)
+- 김하연 [Velog](https://velog.io/@hayeooooon)
