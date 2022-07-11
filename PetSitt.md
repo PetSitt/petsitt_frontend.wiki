@@ -15,6 +15,7 @@ UI/UX : 고가은
 - Kakao 지도
 - 무한스크롤
 - Multi Datepicker
+- WebSocket
 
 # 🖇 개발일지
 - 소윤호 [Tistory](https://triplexlab.tistory.com/)
