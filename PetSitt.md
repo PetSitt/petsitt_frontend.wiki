@@ -22,4 +22,4 @@ UI/UX : 고가은
 | Name | Blog | Share |
 |------------|------------|------------|
 |소윤호|[Tistory](https://triplexlab.tistory.com/)|HTTPS, 회원가입, 비밀번호찾기, CI/CD, Daum postcode API, 반응형, 유저 정보 페이지 조회 및 수정, 반려동물 프로필, 돌보미 프로필, DatePicker 실시간 채팅(Socket.io)|
-|김하연|[Tistory](https://triplexlab.tistory.com/)|로그인, 아이디찾기, Daum postcode API + Kakao Map API 연동, 메인페이지 검색, 상세페이지, 예약페이지, 리뷰/돌봄일지, 실시간 채팅(SSE), 모달 및 얼럿 컴포넌트|
+|김하연|[velog](https://velog.io/@hayeooooon/)|로그인, 아이디찾기, Daum postcode API + Kakao Map API 연동, 메인페이지 검색, 상세페이지, 예약페이지, 리뷰/돌봄일지, 실시간 채팅(SSE), 모달 및 얼럿 컴포넌트|
