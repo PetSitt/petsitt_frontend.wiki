@@ -21,9 +21,7 @@ UI/UX : 고가은
 ## 🧑🏻‍💻역할 분담
 |역할|이름|분담|
 |------|---|---|
-|FE🔰|소윤호|HTTPS, 회원가입, 비밀번호찾기, CI/CD, Daum postcode API, 반응형, 유저 정보 페이지 조회 및 수정, 반려동물 프로필, 돌보미 프로필, DatePicker 실시간 채팅(Socket.io)|
-|FE|김하연|로그인, 아이디찾기, Daum postcode API + Kakao Map API 연동, 메인페이지 검색, 상세페이지, 예약페이지, 리뷰/돌봄일지, 실시간 채팅(SSE), 모달 및 얼럿 컴포넌트|
-|테스트1|테스트2|테스트3|
+|FE🔰|소윤호|HTTPS, 회원가입, 비밀번호찾기, CI/CD, Daum postcode API, 반응형, 유저 정보 페이지 조회 및 수정, 반려동물 프로필, 돌보미 프로필, DatePicker 실시간 채팅(Socket.io)||FE|김하연|로그인, 아이디찾기, Daum postcode API + Kakao Map API 연동, 메인페이지 검색, 상세페이지, 예약페이지, 리뷰&돌봄일지, 실시간 채팅(SSE), 모달 및 얼럿 컴포넌트|
 
 ## 🖇 개발일지
 - 소윤호 [Tistory](https://triplexlab.tistory.com/)
