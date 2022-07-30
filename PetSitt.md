@@ -18,6 +18,7 @@ UI/UX : 고가은
 - Multi Datepicker
 - 실시간 채팅(WebSocket)
 
+## 🧑🏻‍💻역할 분담
 |역할|이름|분담|
 |------|---|---|
 |FE🔰|소윤호|HTTPS, 회원가입, 비밀번호찾기, CI/CD, Daum postcode API, 반응형, 
