@@ -5,6 +5,7 @@
 
 ## 📌 바로가기
 [PetSitt 바로가기](https://petsitt.link/)\
+[노션 바로가기](https://alike-gasosaurus-a29.notion.site/1-1dfc5a2fcf794052acdc2f1805b6ecde)
 [피그마 디자인 보러가기](https://www.figma.com/file/ulD6jP7vEHlwC4PvQ6ipNR/%ED%8E%AB%EC%8B%AF-%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C?node-id=212%3A229)
 
 ## ⏰개발기간
