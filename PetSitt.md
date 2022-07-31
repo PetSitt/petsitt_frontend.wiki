@@ -11,12 +11,15 @@ ReactJS : 소윤호, 김하연, 이정민\
 Node.js : 김형근, 유승완, 서아름, 김정현\
 UI/UX : 고가은
 
-## 🖊 기능(바로가기)
+## 🖊 기능
 - 검색을 통해서 가까운 지역에 살고 있는 돌보미 정보를 찾고, 예약시스템을 통해 돌보미와 연결해주는 기능 제공
 - Kakao 지도
 - 무한스크롤
 - Multi Datepicker
 - 실시간 채팅(WebSocket)
+
+## 🎯 바로가기
+[피그마 디자인 보러가기](https://www.figma.com/file/ulD6jP7vEHlwC4PvQ6ipNR/%ED%8E%AB%EC%8B%AF-%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C?node-id=212%3A229)
 
 ## 🧑🏻‍💻역할 분담
 | Name | Blog | Share |
