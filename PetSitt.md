@@ -3,6 +3,10 @@
 내가 검색한 지역, 조건에 맞는 돌보미의 정보를 제공하고, 예약시스템을 통해 돌보미와 연결주는\
 서비스입니다.
 
+## 📌 바로가기
+[PetSitt 바로가기](https://petsitt.link/)\
+[피그마 디자인 보러가기](https://www.figma.com/file/ulD6jP7vEHlwC4PvQ6ipNR/%ED%8E%AB%EC%8B%AF-%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C?node-id=212%3A229)
+
 ## ⏰개발기간
 2022년 6월 24일 ~ 2022년 7월 31일(6주)
 
@@ -17,10 +21,6 @@ UI/UX : 고가은
 - 무한스크롤
 - Multi Datepicker
 - 실시간 채팅(WebSocket)
-
-## 📌 바로가기
-[PetSitt 바로가기](https://petsitt.link/)\
-[피그마 디자인 보러가기](https://www.figma.com/file/ulD6jP7vEHlwC4PvQ6ipNR/%ED%8E%AB%EC%8B%AF-%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C?node-id=212%3A229)
 
 ## 🧑🏻‍💻역할 분담
 | Name | Blog | Share |
