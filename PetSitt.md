@@ -19,6 +19,7 @@ UI/UX : 고가은
 - 실시간 채팅(WebSocket)
 
 ## 🎯 바로가기
+[PetSitt 바로가기](https://petsitt.link/)
 [피그마 디자인 보러가기](https://www.figma.com/file/ulD6jP7vEHlwC4PvQ6ipNR/%ED%8E%AB%EC%8B%AF-%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C?node-id=212%3A229)
 
 ## 🧑🏻‍💻역할 분담
